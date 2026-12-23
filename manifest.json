@@ -1,11 +1,11 @@
 {
-    "name": "nuts_pos",
-    "short_name": "nuts_pos",
+    "name": "nuts-pos demo",
+    "short_name": "nuts-pos demo",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "نسخة تجريبية للعرض — بيانات وهمية",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
