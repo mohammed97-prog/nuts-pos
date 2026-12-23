@@ -104210,13 +104210,16 @@ return new A.ai(B.hK,A.am(A.a([A.bi(s,s,B.r,s,s,new A.bW(B.b4,s,s,A.cy(2),s,s,B.
 A.rC.prototype={
 a8(){return new A.a2g()}}
 A.a2g.prototype={
-alB(a,b,c,d,e,f){var s,r,q,p,o,n,m,l=B.e.L(e*0.075,2),k=B.e.L(e*0.11,2),j=B.e.L(e*0.17,2),i=B.e.L(e*0.07,2),h='<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>\u0645\u0644\u0635\u0642\u0627\u062a \u0627\u0644\u0623\u0633\u0639\u0627\u0631</title><style>'+("@page{size:"+f+";margin:0}")+'*{box-sizing:border-box}html,body{margin:0;padding:0;background:#fff;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif}'+(".label{width:"+B.e.L(d,2)+"mm;height:"+B.e.L(e,2)+"mm;padding:1mm 1.4mm;display:flex;")+"flex-direction:column;align-items:center;justify-content:space-between;text-align:center;page-break-after:always;break-after:page}.label:last-child{page-break-after:auto;break-after:auto}"+(".shop{font-size:"+l+"mm;color:#666;line-height:1}")+(".name{font-size:"+k+"mm;font-weight:700;line-height:1.1;")+("max-height:"+B.e.L(e*0.34,2)+"mm;overflow:hidden}")+(".price{font-size:"+j+"mm;font-weight:700;color:#1F5F52;line-height:1}")+(".bc{font-size:"+i+"mm;letter-spacing:0.4mm;color:#111;line-height:1}")+"</style></head><body>"
-for(s='<div class="name">'+a+"</div>",r='<div class="price">'+b+"</div>",q='<div class="bc">'+c+"</div></div>",p=this.f,o=0;o<p;++o)h=h+'<div class="label"><div class="shop">\u0645\u062a\u062c\u0631 \u0627\u0644\u0645\u0643\u0633\u0631\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a</div>'+s+r+q
-h+='<script>window.addEventListener("load",function(){setTimeout(function(){window.print()},400)})</script></body></html>'
-s=v.G
-n=new s.Blob(A.a([h.charCodeAt(0)==0?h:h],t.s),{type:"text/html;charset=utf-8"})
-m=s.URL.createObjectURL(n)
-s.window.open(m,"_blank")},
+alB(a,b,c,d,e,f){var s,r,q,p,o,n,m,l,k=B.e.L(e*0.075,2),j=B.e.L(e*0.11,2),i=B.e.L(e*0.17,2),h=B.e.L(e*0.07,2),g='<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>\u0645\u0644\u0635\u0642\u0627\u062a \u0627\u0644\u0623\u0633\u0639\u0627\u0631</title><style>'+("@page{size:"+f+";margin:0}")+'*{box-sizing:border-box}html,body{margin:0;padding:0;background:#fff;font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif}'+(".label{width:"+B.e.L(d,2)+"mm;height:"+B.e.L(e,2)+"mm;padding:1mm 1.4mm;display:flex;")+"flex-direction:column;align-items:center;justify-content:space-between;text-align:center;page-break-after:always;break-after:page}.label:last-child{page-break-after:auto;break-after:auto}"+(".shop{font-size:"+k+"mm;color:#666;line-height:1}")+(".name{font-size:"+j+"mm;font-weight:700;line-height:1.1;")+("max-height:"+B.e.L(e*0.34,2)+"mm;overflow:hidden}")+(".price{font-size:"+i+"mm;font-weight:700;color:#1F5F52;line-height:1}")+(".bc{font-size:"+h+"mm;letter-spacing:0.4mm;color:#111;line-height:1}")+"</style></head><body>"
+for(s='<div class="name">'+a+"</div>",r='<div class="price">'+b+"</div>",q='<div class="bc">'+c+"</div></div>",p=this.f,o=0;o<p;++o)g=g+'<div class="label"><div class="shop">\u0645\u062a\u062c\u0631 \u0627\u0644\u0645\u0643\u0633\u0631\u0627\u062a \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a</div>'+s+r+q
+g+='<script>window.addEventListener("load",function(){setTimeout(function(){window.print()},400)})</script></body></html>'
+n=g.charCodeAt(0)==0?g:g
+g=v.G
+m=g.window.open("","_blank")
+if(m!=null){m.document.open()
+m.document.write(n)
+m.document.close()}else{l=new g.Blob(A.a([n],t.s),{type:"text/html;charset=utf-8"})
+g.window.location.href=g.URL.createObjectURL(l)}},
 H(a){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=a.Z(t.G).f.c,c=A.M(d).i("J<1>"),b=A.I(new A.J(d,new A.aDJ(),c),c.i("k.E"))
 if(f.d.length===0&&b.length!==0)f.d=B.c.gU(b).a
 s=A.aSs(new A.J(b,new A.aDK(f),A.M(b).i("J<1>")))
